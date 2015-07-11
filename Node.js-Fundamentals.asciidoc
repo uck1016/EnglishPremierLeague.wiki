@@ -12,14 +12,16 @@
 }  
 //Test function to test above Async function using assert.ok which tests for the value to be true.
     function toDoAsyncTest(callback){  
-    toDoAsync(function(value){  
-        assert.ok(value,"value should be passed as true to the callback");  
-        callback();  
+dcaca
+    toDoAsync(function(value){    
+        assert.ok(value,"value should be passed as true to the callback");    
+        callback();    
     })  
    }  
-   toDoAsyncTest(function(){  
-   console.log("test was passed");  
-   })
+   toDoAsyncTest(function(){    
+   console.log("test was passed");    
+   })  
+
 
 
 
