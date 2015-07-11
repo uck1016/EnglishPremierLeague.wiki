@@ -1,5 +1,6 @@
 Core Modules  
-"assert"- the basis for most Node Unit Testing is built-in assert module.    
+"assert"- the basis for most Node Unit Testing is built-in assert module.  
+-----------------------------------------------------------------------------------------------------------   
 1.It basically tests a condition and if the condition fails, throws an error.   
 2.It is analogous to JUnit in Java and "equal" is the assert module's most used assertion.  
 3.//assert.equal("expected value","actual value","assertion message");  
