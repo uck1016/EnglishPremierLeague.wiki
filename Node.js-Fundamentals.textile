@@ -23,6 +23,12 @@ dcaca
    toDoAsyncTest(function(){    
    console.log("test was passed");    
    })  
+h3.Mongoose ORM: a node module that interfaces with mongoDB  
+# Models in Mongoose provide an interface to collections in MongoDB as well as additional functionality such as schema hierarchy, midlleware and validations.  
+# Schema hierarchy allows the association of a model to another model. Ex: a Blog post to contain comments.  
+# Middleware allows transformation of data or the triggering of logic during model data operations, making possible, tasks like pruning child data when parent is removed.  
+# Validation allows us the validate the data at schema level, rather than having to manually deal with it.  
+  
 
 
 
